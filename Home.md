@@ -28,3 +28,9 @@ var wlk = HPacket(652, [3, 5]) // RoomUserWalk
 wlk.toExpression()
 sendToServer(wlk)
 ```
+
+```js
+var wlk = HPacketToServer("RoomUserWalk", [3, 5]) // same as `HPacket("RoomUserWalk", [3, 5], TOSERVER)`
+wlk.toExpression()
+sendToServer(wlk)
+```
